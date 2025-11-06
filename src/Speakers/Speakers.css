@@ -1,0 +1,122 @@
+
+.Speakers-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 8%;
+  background: linear-gradient(to right, black, black);
+}
+
+.speakers_headings {
+  text-align: center;
+  font-size: 3rem;
+  color: #fff;
+  margin-bottom: 50px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Speaker Cards Grid */
+.Speakers-cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  width: 100%;
+  max-width: 1300px;
+}
+
+/* Card Wrapper */
+.Speakers_contain {
+  position: relative;
+  width: 90%;
+  height: 520px;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 5px solid white;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.Speakers_contain:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 10px 30px rgba(255, 255, 255, 0.2);
+}
+
+/* Inner Card */
+.Speakers_inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: background-color 0.3s ease-in-out;
+}
+
+/* Image */
+.Speaker-image {
+  width: 100%;
+  height: 118%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+/* White Overlay on Hover */
+.Speaker-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to left, red, black);
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+  transform: translateY(100%);
+}
+
+/* Show Overlay on Hover */
+.Speakers_contain:hover .Speaker-image {
+  opacity: 0;
+}
+
+.Speakers_contain:hover .Speaker-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Text Inside White Overlay */
+.Speaker-overlay h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.Speaker-overlay p {
+  font-size: 1.3rem;
+  color: #fff;
+  padding: 0 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .Speakers-cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Speakers-cards-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .speakers_headings {
+    font-size: 2.5rem;
+  }
+}

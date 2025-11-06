@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@600;700&display=swap');
+
+.sponsors-container-dark {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at top left, #0f0f12, #000000);
+  color: #fff;
+  padding: 100px 20px;
+  overflow: hidden;
+}
+
+.sponsors-heading-dark {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 100px;
+  text-transform: uppercase;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
+}
+
+.updating-section-dark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40vh;
+}
+
+.updating-text-dark {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0% {
+    text-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
+  }
+  50% {
+    text-shadow: 0 0 25px rgba(168, 85, 247, 0.6);
+  }
+  100% {
+    text-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
+  }
+}
+
+/* Optional soft background fade animation */
+@keyframes fadeBg {
+  from {
+    background: radial-gradient(circle at top left, #0f0f12, #000000);
+  }
+  to {
+    background: radial-gradient(circle at bottom right, #18181b, #000000);
+  }
+}
